@@ -1,0 +1,34 @@
+name: catatan_keuangan
+description: "Catatan keuangan offline: transaksi, dompet, anggaran, tagihan, rencana, dan backup."
+publish_to: 'none'
+version: 0.2.0+2
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  sqflite: ^2.4.0
+  path: ^1.9.0
+  intl: ^0.20.0
+  share_plus: ^13.3.1
+  path_provider: ^2.1.6
+  file_picker: ^13.1.0
+  pdf: ^3.13.1
+  flutter_local_notifications: 22.3.2
+  timezone: ^0.11.2
+  flutter_timezone: ^5.1.1
+  local_auth: ^3.0.2
+  flutter_secure_storage: ^11.2.0
+  crypto: ^3.0.8
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.4
+
+flutter:
+  uses-material-design: true
